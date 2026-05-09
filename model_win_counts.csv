@@ -1,0 +1,8 @@
+model,MAE_wins,RMSE_wins,MAPE_wins,Total_wins
+LightGBM,6,7,7,20
+NBEATS,5,4,4,13
+Naive,4,2,3,9
+AutoARIMA,2,2,2,6
+AutoETS,0,2,2,4
+SeasonalNaive,1,1,1,3
+NHITS,1,1,0,2
